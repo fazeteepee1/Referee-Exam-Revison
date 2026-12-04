@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#101a2b">
+  <meta name="description" content="Mobile-first football referee exam revision practice.">
+  <title>Referee Exam Revision</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Referee Exam Revision home">
+      <span class="brand-mark">R</span>
+      <span><strong>REFEREE</strong><small>EXAM REVISION</small></span>
+    </a>
+    <button class="icon-btn" id="themeBtn" aria-label="Toggle colour theme">☼</button>
+  </header>
+
+  <main id="app" class="shell">
+    <section class="hero">
+      <div class="eyebrow">YOUR MATCH-OFFICIAL STUDY HUB</div>
+      <h1>Know the Laws.<br><span>Own the game.</span></h1>
+      <p>Build your confidence with short revision sessions, scenario questions and mock tests.</p>
+      <div class="hero-meta"><span class="live-dot"></span> PERSONAL REVISION • WORKS OFFLINE AFTER FIRST LOAD</div>
+    </section>
+
+    <section class="stats-grid" aria-label="Your progress">
+      <article class="stat-card"><span class="stat-icon">◎</span><strong id="statAccuracy">—</strong><small>Accuracy</small></article>
+      <article class="stat-card"><span class="stat-icon">✓</span><strong id="statAnswered">0</strong><small>Answered</small></article>
+      <article class="stat-card"><span class="stat-icon">↗</span><strong id="statBest">0%</strong><small>Best mock</small></article>
+    </section>
+
+    <section class="section-heading">
+      <div><div class="eyebrow">CHOOSE YOUR SESSION</div><h2>Ready to revise?</h2></div>
+    </section>
+
+    <section class="action-grid">
+      <button class="action-card featured" data-action="practice">
+        <span class="action-icon">✎</span><span class="action-title">Quick practice</span>
+        <span class="action-desc">A mix of questions with instant explanations.</span><span class="action-arrow">→</span>
+      </button>
+      <button class="action-card" data-action="mock">
+        <span class="action-icon">◷</span><span class="action-title">Mock exam</span>
+        <span class="action-desc">20 questions. Test yourself under pressure.</span><span class="action-arrow">→</span>
+      </button>
+      <button class="action-card" data-action="topics">
+        <span class="action-icon">▤</span><span class="action-title">Study topics</span>
+        <span class="action-desc">Browse the 17 Laws and referee duties.</span><span class="action-arrow">→</span>
+      </button>
+      <button class="action-card" data-action="review">
+        <span class="action-icon">↺</span><span class="action-title">Review mistakes</span>
+        <span class="action-desc">Retry questions you have answered incorrectly.</span><span class="action-arrow">→</span>
+      </button>
+    </section>
+
+    <section class="progress-panel">
+      <div class="panel-head"><div><div class="eyebrow">KEEP MOVING FORWARD</div><h2>Your revision</h2></div><span class="progress-ring" id="progressRing">0%</span></div>
+      <div class="progress-track"><span id="progressBar"></span></div>
+      <p id="progressText">Answer questions to start building your progress.</p>
+      <div class="weak-row"><span>Focus area</span><strong id="weakTopic">Not enough data yet</strong></div>
+    </section>
+
+    <section class="source-panel">
+      <div class="eyebrow">STUDY FROM THE SOURCE</div>
+      <h2>Official reference material</h2>
+      <p>Use the current Laws alongside your course notes. Your centre's assessment guidance takes priority for the exact evidence and assessment method.</p>
+      <a href="https://www.theifab.com/laws-of-the-game-documents/" target="_blank" rel="noopener">IFAB Laws of the Game ↗</a>
+      <a href="https://www.sqa.org.uk/sqa/94817.html" target="_blank" rel="noopener">Qualifications Scotland: PDA Refereeing ↗</a>
+      <a href="https://www.scottishfa.co.uk/en/referees/referee-education/referee-courses" target="_blank" rel="noopener">Scottish FA referee education ↗</a>
+    </section>
+    <footer>Independent revision aid • Not an official SFA or Qualifications Scotland app</footer>
+  </main>
+
+  <nav class="bottom-nav" aria-label="Main navigation">
+    <button class="nav-item active" data-nav="home"><span>⌂</span>Home</button>
+    <button class="nav-item" data-nav="practice"><span>✎</span>Practice</button>
+    <button class="nav-item" data-nav="topics"><span>▤</span>Topics</button>
+    <button class="nav-item" data-nav="progress"><span>▥</span>Progress</button>
+  </nav>
+  <div id="toast" class="toast" role="status"></div>
+  <script src="questions.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
